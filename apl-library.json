@@ -7,9 +7,7 @@
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "more_itertools",
-    "more_itertools.more",
-    "more_itertools.recipes"
+    "more_itertools"
   ],
   "keywords": [
     "apl",

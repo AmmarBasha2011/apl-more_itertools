@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها more_itertools، more_itertools.more، more_itertools.recipes، فلازم تكون متسطبة:
 
 ```
-pip install more_itertools more_itertools.more more_itertools.recipes
+pip install more_itertools
 ```
 
 ## الكلمات اللي بتضيفها
