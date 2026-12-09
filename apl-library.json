@@ -1,18 +1,19 @@
 {
-  "name": "more_itertools",
-  "version": "1.0.0",
-  "title": "مكتبة more_itertools للغة APL",
-  "description": "كلمات عربية للغة APL تلف more_itertools, more_itertools.more, more_itertools.recipes.",
-  "entry": "more_itertools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "more_itertools"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "more_itertools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-more_itertools"
+ "name": "more_itertools",
+ "version": "1.0.0",
+ "title": "مكتبة more_itertools للغة APL",
+ "description": "كلمات عربية للغة APL تلف more_itertools, more_itertools.more, more_itertools.recipes.",
+ "entry": "more_itertools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "more_itertools"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "more_itertools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-more_itertools",
+ "package": "more-itertools"
 }
