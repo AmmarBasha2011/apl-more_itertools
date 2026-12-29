@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة more_itertools للغة APL
 
 كلمات عربية للغة APL تلف more_itertools, more_itertools.more, more_itertools.recipes.
